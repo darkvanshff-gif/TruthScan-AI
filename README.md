@@ -1,1 +1,0 @@
-# TruthScan-AI
